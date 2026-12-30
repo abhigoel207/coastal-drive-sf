@@ -1,0 +1,7 @@
+{
+  "name": "coastal-drive-site",
+  "private": true,
+  "scripts": {
+    "build": "node assemble.js"
+  }
+}
